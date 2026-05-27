@@ -1,0 +1,28 @@
+{
+  "name": "stackpicker",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "ex": "tsx ./scripts/stackpicker.ts",
+    "tools": "tsx scripts/tools-stream.ts",
+    "search": "tsx scripts/search.ts",
+    "search:stop-on-tavily": "STOP_ON_TAVILY=true tsx scripts/search.ts",
+    "search:force-tavily": "TOOL_CHOICE=tavilySearch tsx scripts/search.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@openrouter/ai-sdk-provider": "^2.9.0",
+    "@tavily/ai-sdk": "^0.5.0",
+    "ai": "^6.0.191",
+    "dotenv": "^17.4.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3"
+  }
+}
